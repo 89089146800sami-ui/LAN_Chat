@@ -1,6 +1,8 @@
 # LAN Chat
 
-Приватный Flutter-проект для чата и обмена файлами между устройствами в одной локальной сети.
+Flutter-проект для чата и обмена файлами между устройствами в одной локальной сети.
+
+[![Последняя версия](https://img.shields.io/github/v/release/89089146800sami-ui/Marea?style=for-the-badge&label=Версия&color=79E3CC&labelColor=14242D)](https://github.com/89089146800sami-ui/LAN_Chat/releases/latest)
 
 ## Возможности
 
