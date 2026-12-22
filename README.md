@@ -3,7 +3,7 @@
 Flutter-проект для чата и обмена файлами между устройствами в одной локальной сети.
 
 [![Скачать LAN_Chat](https://img.shields.io/badge/Скачать_для_Windows_x64-79E3CC?style=for-the-badge&labelColor=14242D)](https://github.com/89089146800sami-ui/LAN_Chat/releases/latest)
-[![Последняя версия](https://img.shields.io/github/v/release/89089146800sami-ui/Marea?style=for-the-badge&label=Версия&color=79E3CC&labelColor=14242D)](https://github.com/89089146800sami-ui/LAN_Chat/releases/latest)
+[![Последняя версия](https://img.shields.io/github/v/release/89089146800sami-ui/LAN_Chat?style=for-the-badge&label=Версия&color=79E3CC&labelColor=14242D)](https://github.com/89089146800sami-ui/LAN_Chat/releases/latest)
 
 ## Возможности
 
