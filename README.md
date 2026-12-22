@@ -34,5 +34,3 @@ Flutter-проект для чата и обмена файлами между �
 - Windows Firewall должен разрешить входящие подключения для приложения или TCP-порта `45455`;
 - текущая версия не использует шифрование и авторизацию;
 - история сообщений хранится в памяти и очищается после перезапуска.
-
-This is a solid MVP: the next production steps would be encrypted transport/authentication, persistent message history, resumable uploads, progress indicators, and a proper peer-specific conversation model.
