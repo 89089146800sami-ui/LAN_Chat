@@ -6,7 +6,6 @@
 
 [![Скачать Windows x64](https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C_Windows_x64-C4B0FF?style=for-the-badge&labelColor=202335)](https://github.com/89089146800sami-ui/LAN_Chat/releases/latest/download/Release.zip)
 [![Последняя версия](https://img.shields.io/github/v/release/89089146800sami-ui/LAN_Chat?style=for-the-badge&label=Версия&color=C4B0FF&labelColor=202335)](https://github.com/89089146800sami-ui/LAN_Chat/releases/latest)
-[![Скачивания](https://img.shields.io/github/downloads/89089146800sami-ui/LAN_Chat/total?style=for-the-badge&label=Скачивания&color=C4B0FF&labelColor=202335)](https://github.com/89089146800sami-ui/LAN_Chat/releases)
 
 [Установка](#установка) · [Возможности](#возможности) · [Как это работает](#как-это-работает) · [Сборка](#сборка-из-исходников) · [Сообщить об ошибке](https://github.com/89089146800sami-ui/LAN_Chat/issues/new)
 
